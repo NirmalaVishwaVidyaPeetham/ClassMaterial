@@ -542,10 +542,10 @@ No classes; Completed programming HWs (new and old); Revision; Submitted AI Home
       3. HW: Solve chapter 8 from textbook - equations in one variable
    
    2. HW: Complete previous HWs
-
-
-
-
+      
+      
+      
+      
 
 **TODOs:**
 
@@ -601,7 +601,9 @@ Maths:
 
 5. Equations in two variables - extend from class discussion
    
-   
+   1. Lean proofs ? : "Lean is both an open-source functional programming language and an interactive theorem prover (proof assistant)"
+      
+      
 
 Programming: 
 
@@ -612,6 +614,10 @@ Programming:
 3. Python book; Then Algorithms textbook
 
 4. Updated family tree - as exhaustive as possible - with siblings, cousins etc. - Project - program - sets - functions - database -; Make it as a simple webpage to share with family groups so everyone can update on their own.. 
+
+5. Equations in two variables - extend from class discussion
+   
+   1. Lean proofs ? : "Lean is both an open-source functional programming language and an interactive theorem prover (proof assistant)"
    
    
 
