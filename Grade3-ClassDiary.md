@@ -492,8 +492,8 @@ No classes; Completed programming HWs (new and old); Revision; Submitted AI Home
    1. HW: Prepare an updated family tree - make it as detailed as possible
    
    2. HWs: Complete previous HWs
-
-
+      
+      
 
 **<u>20112026 Friday:</u>**
 
@@ -508,8 +508,42 @@ No classes; Completed programming HWs (new and old); Revision; Submitted AI Home
    1. HW: Complete previous HWs
    
    2. Tried creating AI tranlation foor Swaranjali book - TODO
+      
+      
+
+**<u>23112026 Monday - 27112026 Friday:</u>** Thanksgiving break; Completed HWs, revision;
+
+
+
+**<u>30112026 Monday - 04122026 Friday:</u>** Complted HWs, and revision; 
+
+
+
+**<u>07122026 Monday:</u>**
+
+1. Telugu: 
    
+   1. HW: Complete all previous HWs
    
+   2. Ramayana Ayodhya Kanda - Read up to "Kaikeyi Kopa Gruham" 
+   
+   3. Wrote word-by-word meanings for the entire Ramayana using AI
+      
+      1. HW: Everything read so far - must learn all the meanings
+
+2. Maths: 
+   
+   1. Learnt solving equations in two variables (x and y)
+      
+      1. HW: Solve the new set of equations from class notes 
+      
+      2. HW: Create python program to solve such equations given a set of paramters
+      
+      3. HW: Solve chapter 8 from textbook - equations in one variable
+   
+   2. HW: Complete previous HWs
+
+
 
 
 
@@ -551,6 +585,8 @@ Maths:
    
    1. Experiment to determine pi - follow scientific method
       1. See AI notes \- follow up experiments
+      2. Learn basic statistics - t tests - 1 sample and 2 sample etc. as functions..  
+      3. Describe circle - similarity - regular polygons - concentric - increase to infinite sides.. explain also limits with this .. animation.. ; also area of a sector; 
    2. Angles, line segments, why corresponding angles are equal, line rotations;Rays; If else loop shapes, quadrilateral, sum of angles, convex, concave, polygon
    3. Areas; 
    4. Complete Prealgebra textbook
@@ -562,6 +598,8 @@ Maths:
    make a visual ttest calculator, and a poster
 
 4. Sets programming 
+
+5. Equations in two variables - extend from class discussion
    
    
 
