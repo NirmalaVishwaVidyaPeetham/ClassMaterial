@@ -479,3 +479,8 @@
 2. Maths (Pre-Algebra 2e WEB Book): 4 hours 30 minutes \- 11:30 AM to 4:00 PM
 3. Music Practice: 30 minutes \- 6:00 to 6:30 PM
 4. **_<u>Total:</u>_ 6 hours**
+
+**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+**_<u>8 December 2026 \- Tuesday</u>_**
+1. Maths (Solving 2 Algebraic Equations like "$ax + by = c; dx - ey = f; x = ?, y = ?$"): 4 hours \- 10:30 AM to 1:30 PM; 2:00 to 3:00 PM
+2. **_<u>Total:</u>_ 4 hours**

@@ -544,8 +544,42 @@ No classes; Completed programming HWs (new and old); Revision; Submitted AI Home
    2. HW: Complete previous HWs
       
       
+
+**<u>08122026 Tuesday:</u>**
+
+1. English: Read 'Divine Cool Breeze' excerpts on William Blake until page 5/11
+   
+   1. HW: Complete previous HWs 
+   
+   2. HW: Read AI summaries 
+   
+   3. HW: Watch videos on St Michael, St. George, Bhairavanath, Veerabhadra, Mahavira
       
+      1. https://www.bbc.co.uk/teach/school-radio/articles/zj8d47h
       
+      2. https://www.youtube.com/watch?v=DhWHnWCCF_U 
+      
+      3. https://tubitv.com/tv-shows/553212/s01-e23-saint-george%20%20
+      
+      4. https://tubitv.com/tv-shows/553206/s01-e17-michael-the-archangel%20
+      
+      5. https://tubitv.com/movies/100033041/saint-michael-meet-the-angel%20
+      
+      6. https://www.youtube.com/watch?v=nc0HHxaGgTM
+      
+      7. For Veerabhadra and Bhairavnath: Devon ka dev Mahadev - Episode 127, S3 E29, S3 E30, S4 E2 (S1 E109), Episode 601 (S24 E16), Episode 635, Episode 646 (S28 E6), Episode 647 (S28 E7), Episode 650
+      
+      8. Mahavira: 
+         
+         1. [Mahaveer | Part 1 | English Animation Film For Kids | ECHO KIDZ - YouTube](https://www.youtube.com/watch?v=pOle9D5aBGQ)
+         
+         2. [Mahaveer | Part 2 | English Animation Film For Kids | ECHO KIDS - YouTube](https://www.youtube.com/watch?v=LcGIhs_KDhQ)
+         
+         3. [Bhagwan Mahavira Life full story Animated Film - YouTube](https://www.youtube.com/watch?v=tB1XdgO5_mE)
+
+
+
+
 
 **TODOs:**
 
@@ -618,8 +652,8 @@ Programming:
 5. Equations in two variables - extend from class discussion
    
    1. Lean proofs ? : "Lean is both an open-source functional programming language and an interactive theorem prover (proof assistant)"
-   
-   
+      
+      
 
 Techology: 
 
