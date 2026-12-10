@@ -576,6 +576,22 @@ No classes; Completed programming HWs (new and old); Revision; Submitted AI Home
          2. [Mahaveer | Part 2 | English Animation Film For Kids | ECHO KIDS - YouTube](https://www.youtube.com/watch?v=LcGIhs_KDhQ)
          
          3. [Bhagwan Mahavira Life full story Animated Film - YouTube](https://www.youtube.com/watch?v=tB1XdgO5_mE)
+            
+            
+
+**<u>09122026 Wednesday:</u>**
+
+1. Programming: 
+   
+   1. HW: Complete previous HWs
+   
+   2. Checked HW on Set operations
+   
+   3. Learnt about Lean basics for proving maths theorems 
+      
+      1. HW: Read this AI notes and try to run Lean code
+      
+      2. HW: Read AI notes on Lean and try those exercises
 
 
 
@@ -635,7 +651,7 @@ Maths:
 
 5. Equations in two variables - extend from class discussion
    
-   1. Lean proofs ? : "Lean is both an open-source functional programming language and an interactive theorem prover (proof assistant)"
+   1. Lean proofs ? : "Lean is both an open-source functional programming language and an interactive theorem prover (proof assistant)"; Lean companions for all future maths proofs
       
       
 

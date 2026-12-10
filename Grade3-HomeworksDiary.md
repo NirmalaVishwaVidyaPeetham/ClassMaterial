@@ -482,5 +482,13 @@
 
 **\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
 **_<u>8 December 2026 \- Tuesday</u>_**
-1. Maths (Solving 2 Algebraic Equations like "$ax + by = c; dx - ey = f; x = ?, y = ?$"): 4 hours \- 10:30 AM to 1:30 PM; 2:00 to 3:00 PM
+1. Maths (Solving 2 Algebraic Equations): 4 hours \- 10:30 AM to 1:30 PM; 2:00 to 3:00 PM
 2. **_<u>Total:</u>_ 4 hours**
+
+**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
+**_<u>9 December 2026 \- Wednesday</u>_**
+1. English (William Blake's _The Marriage of Heaven and Hell_ Book and AI Summary): 1 hour \- 10:00 to 11:00 AM
+2. Maths (Code for Solving 2 Algebraic Equations): 1 hour \- 11:00 AM to 12:00 PM
+3. Social (Enlightened Education): 2 hours \- 12:00 to 2:00 PM
+4. Music Practice: 30 minutes \- 2:15 to 2:45 PM
+5. **_<u>Total:</u>_ 4 hours 30 minutes**
